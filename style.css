@@ -1,0 +1,36 @@
+body {
+ background-color: #8B008B;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 700px;
+margin: 0;
+
+}
+
+ button{
+background-color:darkred;
+color:aqua;
+font-family: : "bai jamjurre", sans-serif;
+
+
+ }
+
+
+
+ .passo{
+
+display: none;
+
+
+ }
+
+
+
+
+
+ 
+
+
+
+
